@@ -1,4 +1,3 @@
-![](https://github.com/bernardbaker/gftw-hacakathon/blob/develop/art%20work/github%20wiki/wiki%20hero.svg)
 # Welcome to the Grant For The Web - Hackathon FAQ!
 
 
